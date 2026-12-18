@@ -1,0 +1,7 @@
+SELECT 'CREATE ROLE app_owner' WHERE NOT EXISTS (SELECT FROM pg_roles WHERE rolname = 'app_owner')
+\gexec
+SELECT 'CREATE ROLE readonly_user' WHERE NOT EXISTS (SELECT FROM pg_roles WHERE rolname = 'readonly_user')
+\gexec
+
+ALTER ROLE app_owner WITH LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT PASSWORD :'app_owner_password';
+ALTER ROLE readonly_user WITH LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT PASSWORD :'readonly_password';
