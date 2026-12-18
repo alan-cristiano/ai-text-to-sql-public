@@ -75,12 +75,11 @@ Langfuse é opcional: com `LANGFUSE_ENABLED=true` e as chaves no `.env`, cada pe
 
 Expõe duas tools sobre o banco de vendas: `get_schema` e `run_query(sql)` (só `SELECT`, até 200 linhas, timeout de 5 s, via `readonly_user`).
 
+Para testar:
+
 ```bash
 # MCP Inspector
 pnpm dlx @modelcontextprotocol/inspector make mcp
-
-# Claude Code
-claude mcp add text-to-sql -- uv --directory "$(pwd)/backend" run --env-file ../.env python mcp_server.py
 ```
 
 ## Estrutura
