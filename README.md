@@ -2,7 +2,7 @@
 
 Aplicação full stack em que o usuário faz perguntas em português sobre um banco de dados de vendas e recebe a query SQL gerada, o resultado em tabela, um gráfico e uma explicação em linguagem natural.
 
-Projeto de estudo para praticar a integração de LLMs em aplicações full stack, com uma abordagem enxuta: cada conceito é aplicado na versão mínima para exercitar o conceito. **Por ser um projeto de estudos, esse não deve ser utilizado em produção**
+Projeto de estudo para praticar a integração de LLMs em aplicações full stack, com uma abordagem enxuta: cada conceito é aplicado na versão mínima para exercitar o conceito. **Por ser um projeto de estudos/demonstração, esse não deve ser utilizado em produção**
 
 Os dados utilizados no projeto são **fictícios**, criados apenas para visualização das funcionalidades da aplicação.
 
